@@ -15,12 +15,14 @@ ALL_PAGE = os.path.join(ROOT, 'tweets', 'index.html')
 SITEMAP = os.path.join(ROOT, 'sitemap.xml')
 HOME_N = 6  # cards on the homepage
 
-CATS = [('all', 'All'), ('business', 'Entrepreneurship'), ('quotes', 'Life Quotes'), ('marketing', 'Marketing / SEO'), ('ai', 'AI &amp; Tech'), ('funny', 'Funny'),
-        ('music', 'Music'), ('sports', 'Sports'), ('family', 'Family'), ('watches', 'Watches')]
+CATS = [('all', 'All'), ('business', 'Entrepreneurship'), ('quotes', 'Life Quotes'), ('apps', 'Apps'), ('marketing', 'Marketing / SEO'),
+        ('content', 'Content / YouTube'), ('ai', 'AI &amp; Tech'), ('funny', 'Funny'), ('music', 'Music'), ('sports', 'Sports'),
+        ('health', 'Health &amp; Fitness'), ('family', 'Family'), ('watches', 'Watches')]
 # other names people may type or pick in the shortcut
 ALIASES = {'entrepreneurship': 'business', 'startups': 'business', 'money': 'business', 'seo': 'marketing',
            'marketing/seo': 'marketing', 'growth': 'marketing', 'tech': 'ai', 'humor': 'funny',
-           'life': 'quotes', 'quote': 'quotes', 'lifequotes': 'quotes', 'life quotes': 'quotes', 'wisdom': 'quotes'}
+           'life': 'quotes', 'quote': 'quotes', 'lifequotes': 'quotes', 'life quotes': 'quotes', 'wisdom': 'quotes',
+           'app': 'apps', 'youtube': 'content', 'video': 'content', 'fitness': 'health'}
 # "auto": every keyword hit scores for its category (weight in front), the highest total wins
 KEYWORDS = {
     'watches': (3, r'\b(rolex|patek|omega|audemars|richard mille|gmt|daytona|submariner|horolog\w*|wristwatch|timepiece|cartier)\b'),
@@ -29,14 +31,18 @@ KEYWORDS = {
     'family': (2, r'\b(kids?|my son|my daughter|baby|toddler|wife|husband|dad|mom|parents?|parenting|family|children|grandparents?)\b'),
     'marketing': (2, r'\b(seo|serp|backlinks?|index(ed|ing)?|crawl\w*|google search|gsc|search console|keywords?|rank(ing|s)?|organic|traffic|'
                      r'ads?|meta ads|google ads|apple ads|search ads|cpm|cpc|ctr|roas|creatives?|ugc|hooks?|funnel|landing page|'
-                     r'viral|views|followers|audience|tiktok|reels|shorts|youtube|faceless|niches?|content|carousels?|newsletter|'
+                     r'viral|followers|audience|carousels?|newsletter|'
                      r'personal brand|brand|marketing|growth|distribution|acquisition|onboarding|conversion|copywriting)\b'),
     'ai': (2, r'\b(ai|claude|opus|sonnet|gpt|chatgpt|grok|gemini|llm|openai|anthropic|cursor|replit|vibe.?cod\w*|prompts?|agents?|'
               r'models?|automation|automate\w*|bots?|github|repo|api|code|coding|developer|open.?source|starlink|software)\b'),
     'business': (2, r'(\$\d|\bmrr\b|\barr\b|revenue|profit|startup|founder|entrepreneur\w*|business|app store|saas|/mo\b|/month|'
                     r'per month|million|\$1m|solo|side hustle|make money|making money|income|apps? making|bootstrap\w*|exit|acquired)'),
-    'quotes': (2, r'(life|happy|happiness|joy|grateful|gratitude|privilege|mind|discipline|depression|dopamine|energy|'
-                  r'patience|wisdom|regret|fear|courage|habits?|genius|idiot|motion|avoid\w*|purpose|peace|relationships?)'),
+    'quotes': (2, r'\b(life|happy|happiness|joy|grateful|gratitude|privilege|mind|discipline|depression|dopamine|energy|'
+                  r'patience|wisdom|regret|fear|courage|habits?|genius|idiot|motion|avoid\w*|purpose|peace|relationships?)\b'),
+    'apps': (3, r'\b(apps?|app store|mrr|onboarding|paywall|subscriptions?|ios|android|xcode|testflight|apple (search )?ads)\b'),
+    'content': (3, r'\b(youtube|yt|faceless|channels?|shorts|reels?|tiktoks?|views|thumbnails?|rpm|niches?|creators?|videos?|content)\b'),
+    'health': (3, r'\b(health|healthy|fitness|gym|workouts?|protein|sleep|diet|nutrition|longevity|cardio|weight loss|calories|'
+                  r'supplements?|creatine|sauna|cold plunge|running|marathon|steps a day)\b'),
     'funny': (3, r'(😂|🤣|lmao|\blol\b|hilarious|funny|meme|no context|snl)'),
 }
 MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()

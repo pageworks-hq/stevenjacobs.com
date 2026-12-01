@@ -17,7 +17,7 @@
     "h": 2160
    }
   ],
-  "cat": "marketing"
+  "cat": "apps"
  },
  {
   "id": "2126625397991256342",
@@ -206,7 +206,7 @@
     "h": 1280
    }
   ],
-  "cat": "marketing"
+  "cat": "content"
  },
  {
   "id": "2124010706886406489",
@@ -345,7 +345,7 @@
   "date": "2026-11-08",
   "likes": 121,
   "media": [],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2089939968974090491",
@@ -364,7 +364,7 @@
     "h": 509
    }
   ],
-  "cat": "marketing"
+  "cat": "apps"
  },
  {
   "id": "2118430317635608930",
@@ -383,7 +383,7 @@
     "h": 1152
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2118385387030937779",
@@ -402,7 +402,7 @@
     "h": 2048
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2118022461274882498",
@@ -421,7 +421,7 @@
     "h": 600
    }
   ],
-  "cat": "marketing"
+  "cat": "apps"
  },
  {
   "id": "2118093869556408468",
@@ -459,7 +459,7 @@
     "h": 1462
    }
   ],
-  "cat": "business"
+  "cat": "content"
  },
  {
   "id": "2117699562781757616",
@@ -498,7 +498,7 @@
     "h": 976
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2117309038526701834",
@@ -517,7 +517,7 @@
     "h": 1701
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2117172129196114220",
@@ -536,7 +536,7 @@
     "h": 1850
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2117090283745853721",
@@ -842,7 +842,7 @@
     "h": 1316
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2116711832022868037",
@@ -873,7 +873,7 @@
     "h": 2044
    }
   ],
-  "cat": "business"
+  "cat": "content"
  },
  {
   "id": "2116648239923413025",
@@ -912,7 +912,7 @@
     "h": 669
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2082916274024108520",
@@ -1016,7 +1016,7 @@
     "h": 2048
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2095351390415507481",
@@ -1041,7 +1041,7 @@
     "h": 2048
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2096270126475542648",
@@ -1061,7 +1061,7 @@
     "h": 1078
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2096506121498546364",
@@ -1183,7 +1183,7 @@
     "h": 1080
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2100977378323283999",
@@ -1202,7 +1202,7 @@
     "h": 800
    }
   ],
-  "cat": "business"
+  "cat": "content"
  },
  {
   "id": "2108376910577246579",
@@ -1214,7 +1214,7 @@
   "date": "2026-10-09",
   "likes": 2233,
   "media": [],
-  "cat": "ai"
+  "cat": "apps"
  },
  {
   "id": "2113314596505456785",
@@ -1234,7 +1234,7 @@
     "h": 1080
    }
   ],
-  "cat": "business"
+  "cat": "content"
  },
  {
   "id": "2116164330014007296",
@@ -1273,7 +1273,7 @@
     "h": 976
    }
   ],
-  "cat": "marketing"
+  "cat": "content"
  },
  {
   "id": "2116337353904288234",
@@ -1383,7 +1383,7 @@
     "h": 900
    }
   ],
-  "cat": "marketing"
+  "cat": "content"
  },
  {
   "id": "2103836416908394745",
@@ -1402,7 +1402,7 @@
     "h": 1258
    }
   ],
-  "cat": "business"
+  "cat": "apps"
  },
  {
   "id": "2107821865368502470",
@@ -1425,7 +1425,7 @@
  },
  {
   "id": "2106853265694503064",
-  "cat": "marketing",
+  "cat": "content",
   "name": "Archive",
   "handle": "ArchiveExplorer",
   "avatar": "https://pbs.twimg.com/profile_images/2086925069217841152/bbR9tdhJ_normal.jpg",
@@ -1451,7 +1451,7 @@
  },
  {
   "id": "2107495585880354974",
-  "cat": "business",
+  "cat": "apps",
   "name": "Jacob Rodri",
   "handle": "jacobrodri_",
   "avatar": "https://pbs.twimg.com/profile_images/1854668321909850112/rN99eiEX_normal.jpg",
@@ -1509,7 +1509,7 @@
  },
  {
   "id": "2107478486227071360",
-  "cat": "ai",
+  "cat": "apps",
   "name": "Suraj Sharma",
   "handle": "suraj_sharma14",
   "avatar": "https://pbs.twimg.com/profile_images/2079192339889938432/WEbyDq4I_normal.jpg",
@@ -1521,7 +1521,7 @@
  },
  {
   "id": "2105641648956875244",
-  "cat": "marketing",
+  "cat": "content",
   "name": "YouTube Automation",
   "handle": "Ytautomation6",
   "avatar": "https://pbs.twimg.com/profile_images/1946047588802699264/7A2a_G-x_normal.jpg",
@@ -1585,7 +1585,7 @@
  },
  {
   "id": "2104647866912292938",
-  "cat": "business",
+  "cat": "apps",
   "name": "AI, Ads & Apps ",
   "handle": "AIAdsApps",
   "avatar": "https://pbs.twimg.com/profile_images/1877805472662896640/An9VRYdu_normal.png",
@@ -1660,7 +1660,7 @@
  },
  {
   "id": "2103073588391616658",
-  "cat": "ai",
+  "cat": "apps",
   "name": "Paulo",
   "handle": "paulo_kombucha",
   "avatar": "https://pbs.twimg.com/profile_images/2021923000195448832/cY3O6efb_normal.jpg",
@@ -1699,7 +1699,7 @@
  },
  {
   "id": "2102125395860451591",
-  "cat": "business",
+  "cat": "apps",
   "name": "Jah Mills",
   "handle": "itsjahmills",
   "avatar": "https://pbs.twimg.com/profile_images/2101009488203427840/OInjiSSR_normal.jpg",
@@ -1787,7 +1787,7 @@
  },
  {
   "id": "2111513350261674005",
-  "cat": "business",
+  "cat": "apps",
   "name": "Jacob Rodri",
   "handle": "jacobrodri_",
   "avatar": "https://pbs.twimg.com/profile_images/1854668321909850112/rN99eiEX_normal.jpg",
@@ -1919,7 +1919,7 @@
  },
  {
   "id": "2111121464187597007",
-  "cat": "business",
+  "cat": "apps",
   "name": "Jacob Rodri",
   "handle": "jacobrodri_",
   "avatar": "https://pbs.twimg.com/profile_images/1854668321909850112/rN99eiEX_normal.jpg",
@@ -1938,7 +1938,7 @@
  },
  {
   "id": "2111537722699501942",
-  "cat": "business",
+  "cat": "apps",
   "name": "Ernesto Lopez",
   "handle": "ErnestoSOFTWARE",
   "avatar": "https://pbs.twimg.com/profile_images/1930138018951643136/wEgZY178_normal.jpg",
@@ -1958,7 +1958,7 @@
  },
  {
   "id": "2110733313459487107",
-  "cat": "ai",
+  "cat": "content",
   "name": "rob.",
   "handle": "robiartec",
   "avatar": "https://pbs.twimg.com/profile_images/2107044216622788608/u-q8hY-9_normal.jpg",
@@ -1978,7 +1978,7 @@
  },
  {
   "id": "2111518577409073435",
-  "cat": "marketing",
+  "cat": "apps",
   "name": "Salim",
   "handle": "rsalimx",
   "avatar": "https://pbs.twimg.com/profile_images/2047745729393811456/596TQQDf_normal.jpg",
@@ -2124,7 +2124,7 @@
  },
  {
   "id": "2108259892079554765",
-  "cat": "marketing",
+  "cat": "apps",
   "name": "Thousif",
   "handle": "thousif_maker",
   "avatar": "https://pbs.twimg.com/profile_images/1920366010583945216/BWKC3FrO_normal.jpg",
@@ -2136,7 +2136,7 @@
  },
  {
   "id": "2069468716954226971",
-  "cat": "marketing",
+  "cat": "apps",
   "name": "Frederick James",
   "handle": "frederickjames",
   "avatar": "https://pbs.twimg.com/profile_images/2037147044117438465/yFzxJkLh_normal.jpg",
@@ -2155,7 +2155,7 @@
  },
  {
   "id": "2108216542244839504",
-  "cat": "marketing",
+  "cat": "content",
   "name": "Become Viral | Faceless YouTube Experts",
   "handle": "Become_Viral",
   "avatar": "https://pbs.twimg.com/profile_images/1999593583305711622/a2sckx8x_normal.jpg",
@@ -2167,7 +2167,7 @@
  },
  {
   "id": "2106391572246049239",
-  "cat": "ai",
+  "cat": "content",
   "name": "ViralOps",
   "handle": "ViralOps_",
   "avatar": "https://pbs.twimg.com/profile_images/2087179711902633984/YLi4y8se_normal.jpg",
@@ -2193,7 +2193,7 @@
  },
  {
   "id": "2107833790135402796",
-  "cat": "marketing",
+  "cat": "apps",
   "name": "AI, Ads & Apps ",
   "handle": "AIAdsApps",
   "avatar": "https://pbs.twimg.com/profile_images/1877805472662896640/An9VRYdu_normal.png",
@@ -2252,7 +2252,7 @@
  },
  {
   "id": "2115618441571013084",
-  "cat": "business",
+  "cat": "content",
   "name": "Ryan",
   "handle": "ryangrowthh",
   "avatar": "https://pbs.twimg.com/profile_images/2097149271011438592/Q9mfZr5D_normal.jpg",
@@ -2317,7 +2317,7 @@
  },
  {
   "id": "2114798387249717600",
-  "cat": "business",
+  "cat": "content",
   "name": "Dumble",
   "handle": "Y0urDumble",
   "avatar": "https://pbs.twimg.com/profile_images/2103962793485475840/yB2v8EZQ_normal.jpg",
@@ -2369,7 +2369,7 @@
  },
  {
   "id": "2115442722660037110",
-  "cat": "business",
+  "cat": "content",
   "name": "Ernesto Lopez",
   "handle": "ErnestoSOFTWARE",
   "avatar": "https://pbs.twimg.com/profile_images/1930138018951643136/wEgZY178_normal.jpg",
