@@ -1,5 +1,25 @@
 [
  {
+  "id": "2128347172215152763",
+  "name": "Min Choi",
+  "handle": "minchoi",
+  "avatar": "https://pbs.twimg.com/profile_images/1638359113221517312/CBZaJFyA_normal.jpg",
+  "verified": true,
+  "text": "3.6 years of AI progress",
+  "date": "2026-12-03",
+  "likes": 21400,
+  "media": [
+   {
+    "type": "video",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2128347144755023872/img/wqaIs3ivfFadrwYS.jpg",
+    "src": "https://video.twimg.com/amplify_video/2128347144755023872/vid/avc1/480x536/RxDO6vfNwydJgYEE.mp4",
+    "w": 718,
+    "h": 804
+   }
+  ],
+  "cat": "ai"
+ },
+ {
   "id": "2104626097879175230",
   "name": "Naval",
   "handle": "naval",
