@@ -60,7 +60,9 @@
       ],
       "owns": [
         { "@type": "LodgingBusiness", "name": "Beached Inn", "url": "https://beachedinn.com/", "address": { "@type": "PostalAddress", "addressLocality": "Port Aransas", "addressRegion": "TX", "addressCountry": "US" } },
-        { "@type": "SportsActivityLocation", "name": "Another Nine Pflugerville", "url": "https://anothernine.com/pages/austin-tx", "description": "24/7 private indoor golf simulator suites (opening soon).", "address": { "@type": "PostalAddress", "addressLocality": "Pflugerville", "addressRegion": "TX", "addressCountry": "US" } }
+        { "@type": "SportsActivityLocation", "name": "Another Nine Pflugerville", "url": "https://anothernine.com/pages/austin-tx", "description": "24/7 private indoor golf simulator suites (opening soon).", "address": { "@type": "PostalAddress", "addressLocality": "Pflugerville", "addressRegion": "TX", "addressCountry": "US" } },
+        { "@type": "MobileApplication", "name": "SkyCalm: Fear of Flying", "url": "https://apps.apple.com/us/app/skycalm-fear-of-flying/id6746972686", "operatingSystem": "iOS", "applicationCategory": "HealthApplication" },
+        { "@type": "MobileApplication", "name": "Golf Sim Finder", "url": "https://apps.apple.com/us/app/golf-sim-finder/id6829939385", "operatingSystem": "iOS", "applicationCategory": "SportsApplication" }
       ]
     },
     {
@@ -232,9 +234,14 @@ h2 em{color:var(--accent)}
 .panel-head h2{display:flex;align-items:center;padding:0 16px;margin:0;font:800 12px/1 var(--wide);font-stretch:125%;letter-spacing:.08em;text-transform:uppercase;background:var(--card)}
 .panel-head .count{margin-left:auto;display:flex;align-items:center;gap:8px;padding:0 16px;border-left:1px solid var(--line);background:var(--card);font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .panel-head .count::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.projects{display:grid;grid-template-columns:repeat(3,1fr)}
-.proj{position:relative;display:flex;flex-direction:column;padding:24px 30px 28px;min-height:330px;transition:background .4s}
+.projects{display:grid;grid-template-columns:repeat(6,1fr)}
+.proj{position:relative;display:flex;flex-direction:column;grid-column:span 2;padding:24px 30px 28px;min-height:330px;transition:background .4s}
 .proj+.proj{border-left:1px solid var(--line)}
+/* the apps get a second, wider row */
+.proj.app{grid-column:span 3;min-height:290px;border-top:1px solid var(--line)}
+.proj.app:nth-child(4){border-left:0}
+.proj .art img{width:116px;height:116px;border-radius:26px;box-shadow:0 12px 28px -12px rgba(0,0,0,.45);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.proj:hover .art img{transform:translateY(-6px) rotate(-4deg) scale(1.06)}
 .proj:hover{background:color-mix(in srgb,var(--bg) 55%,var(--card))}
 .proj .num{display:flex;justify-content:space-between;font:400 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .proj .num .live{display:inline-flex;align-items:center;gap:6px;color:var(--accent)}
@@ -450,7 +457,7 @@ h2 em{color:var(--accent)}
 
 @media (max-width:900px){
   .projects,.quotes{grid-template-columns:1fr}
-  .proj{min-height:0}
+  .proj,.proj.app{min-height:0;grid-column:auto}
   .proj+.proj{border-left:0;border-top:1px solid var(--line)}
   .panel-head .count span{display:none}
   .more{flex-direction:column;align-items:stretch;padding:16px 20px}
@@ -565,7 +572,7 @@ h2 em{color:var(--accent)}
   <section id="work">
     <div class="wrap">
       <div class="panel reveal">
-        <div class="panel-head"><span class="no">01</span><h2>Some things I'm working on</h2><span class="count">3 <span>active</span></span></div>
+        <div class="panel-head"><span class="no">01</span><h2>Some things I'm working on</h2><span class="count">5 <span>active</span></span></div>
         <div class="projects">
           <a class="proj" href="https://www.ravejesus.com/" target="_blank" rel="noopener" data-cursor="VISIT">
             <div class="num"><span>RJ-01</span><span>Music</span></div>
@@ -581,6 +588,16 @@ h2 em{color:var(--accent)}
             <div class="num"><span>BI-03</span><span>Port A, TX</span></div>
             <div class="art"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="88" cy="28" r="10" fill="currentColor"/><path d="M88 8v2M108 28h-2M102 14l-2 2M102 42l-2-2" stroke-width="3.5"/><path d="M18 58l32-26 32 26"/><path d="M26 52v36h48V52"/><rect x="43" y="66" width="14" height="22" fill="currentColor"/><path d="M10 98q8-6 16 0t16 0 16 0 16 0 16 0 16 0 16 0"/><path d="M22 108q8-6 16 0t16 0 16 0 16 0 16 0" stroke-width="3.5"/></svg></div>
             <div class="foot"><div><h3>Beached Inn</h3><p>Vacation rental on the beach</p></div><span class="arrow">→</span></div>
+          </a>
+          <a class="proj app" href="https://apps.apple.com/us/app/skycalm-fear-of-flying/id6746972686" target="_blank" rel="noopener" data-cursor="GET APP">
+            <div class="num"><span>SC-04</span><span>iPhone app</span></div>
+            <div class="art"><img src="/skycalm.jpg" alt="SkyCalm app icon" width="116" height="116" loading="lazy"></div>
+            <div class="foot"><div><h3>SkyCalm</h3><p>Calmer flights for nervous flyers</p></div><span class="arrow">→</span></div>
+          </a>
+          <a class="proj app" href="https://apps.apple.com/us/app/golf-sim-finder/id6829939385" target="_blank" rel="noopener" data-cursor="GET APP">
+            <div class="num"><span>GC-05</span><span><span class="live">New version soon</span></span></div>
+            <div class="art"><img src="/golf-sim-finder.jpg" alt="Golf Caddy app icon" width="116" height="116" loading="lazy"></div>
+            <div class="foot"><div><h3>Golf Caddy</h3><p>Find indoor golf simulators near you</p></div><span class="arrow">→</span></div>
           </a>
         </div>
         <div class="more">
