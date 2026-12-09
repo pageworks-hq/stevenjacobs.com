@@ -1,5 +1,31 @@
 [
  {
+  "id": "2129991220868813283",
+  "name": "Simone Canc",
+  "handle": "simonecanciello",
+  "avatar": "https://pbs.twimg.com/profile_images/1819850832537411584/TrTlc_Iu_normal.jpg",
+  "verified": true,
+  "text": "the cheapest AI video model just dropped.\n\nhappywan (wan 4.0) at $0.05/sec.\n\ni made this AI gym influencer for just $0.50 & she could literally sell anything.\n\nhere’s the prompt:\n\n“Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the woman from {image1}.",
+  "date": "2026-12-07",
+  "likes": 844,
+  "media": [
+   {
+    "type": "video",
+    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129991178175074304/img/KqSvXZc1FVFRm6hH.jpg",
+    "src": "https://video.twimg.com/amplify_video/2129991178175074304/vid/avc1/480x852/1MbKCwXIXMJ0HJJq.mp4",
+    "w": 720,
+    "h": 1280
+   },
+   {
+    "type": "photo",
+    "src": "https://pbs.twimg.com/media/HY8_sP7W8AAIBMs.jpg",
+    "w": 1448,
+    "h": 1086
+   }
+  ],
+  "cat": "ai"
+ },
+ {
   "id": "2130364808428212480",
   "name": "Amin",
   "handle": "eCom_Amin",
