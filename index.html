@@ -401,10 +401,13 @@ h2 em{color:var(--accent)}
 .preview.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-4deg)}
 
 /* thoughts */
-.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
-.quote{border:1px solid var(--line);border-radius:22px;padding:32px;font-family:var(--serif);font-size:26px;line-height:1.2;background:color-mix(in srgb,var(--card) 80%,transparent);transition:transform .4s,border-color .4s}
-.quote:hover{transform:translateY(-6px) rotate(-.6deg);border-color:var(--accent)}
-.quote small{display:block;margin-top:22px;font:500 11px var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.believe{margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}
+.believe h3{margin:0 0 24px;font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.6vw,58px);line-height:1}
+.believe h3 em{color:var(--accent)}
+.believe ol{list-style:none;margin:0;padding:0;columns:2 360px;column-gap:56px;counter-reset:b}
+.believe li{break-inside:avoid;counter-increment:b;display:grid;grid-template-columns:46px 1fr;padding:16px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:23px;line-height:1.25;transition:color .3s}
+.believe li::before{content:counter(b,decimal-leading-zero);padding-top:8px;font:500 11px var(--mono);letter-spacing:.1em;color:var(--accent)}
+.believe li:hover{color:var(--accent)}
 
 /* contact */
 .contact{text-align:center;padding:180px 0 120px}
@@ -456,7 +459,7 @@ h2 em{color:var(--accent)}
 
 
 @media (max-width:900px){
-  .projects,.quotes{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
   .proj,.proj.app{min-height:0;grid-column:auto}
   .proj+.proj{border-left:0;border-top:1px solid var(--line)}
   .panel-head .count span{display:none}
@@ -764,10 +767,25 @@ h2 em{color:var(--accent)}
           </a>
         </div>
 
-      <div class="quotes">
-        <div class="quote reveal">"Everyone wants passive income. Almost nothing is passive."<small>— on income</small></div>
-        <div class="quote reveal">"Semi-active income: low startup costs, recurring revenue, good margins."<small>— on building</small></div>
-        <div class="quote reveal">"Not only did it save us time, but it saved us our sanity."<small>— on parenting</small></div>
+      <div class="believe reveal">
+        <h3>Things I <em>truly believe.</em></h3>
+        <ol>
+          <li>Everyone should own a business of some sort.</li>
+          <li>The world would be better if we didn&rsquo;t let politics run our lives.</li>
+          <li>It&rsquo;s better to create than to consume.</li>
+          <li>When you don&rsquo;t create, you decide to create problems instead.</li>
+          <li>You are the average of your five closest friends.</li>
+          <li>Don&rsquo;t listen to the naysayers, especially when it&rsquo;s family and friends. Live your life and achieve what you can achieve.</li>
+          <li>Every failure is a learning experience.</li>
+          <li>Don&rsquo;t wait until you&rsquo;re old to enjoy life. Go on the trip now.</li>
+          <li>Pray for your family and the people around you.</li>
+          <li>Pray for your friends who are battling things they aren&rsquo;t telling anyone about.</li>
+          <li>ADHD is a superpower.</li>
+          <li>“An idiot in motion goes further than a genius at rest.”</li>
+          <li>Your family should be your number one priority.</li>
+          <li>We&rsquo;re living in the most exciting time in history for tech and ambition.</li>
+          <li>Life is hard, but you set your own destiny. Make the changes you need to make.</li>
+        </ol>
       </div>
     </div>
   </section>
