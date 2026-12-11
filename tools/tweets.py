@@ -13,7 +13,7 @@ DATA = os.path.join(ROOT, 'data', 'tweets.json')
 PAGE = os.path.join(ROOT, 'index.html')
 ALL_PAGE = os.path.join(ROOT, 'tweets', 'index.html')
 SITEMAP = os.path.join(ROOT, 'sitemap.xml')
-HOME_N = 6  # cards on the homepage
+HOME_N = 12  # cards on the homepage
 
 CATS = [('all', 'All'), ('business', 'Entrepreneurship'), ('quotes', 'Life Quotes'), ('apps', 'Apps'), ('marketing', 'Marketing / SEO'),
         ('content', 'Content / YouTube'), ('ai', 'AI &amp; Tech'), ('funny', 'Funny'), ('music', 'Music'), ('sports', 'Sports'),
